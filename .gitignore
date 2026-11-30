@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-test/
+build/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.muse-memory/
+supermemory-data/
+.wrangler/
+.dev.vars
