@@ -223,8 +223,8 @@ connection.
 - **Hosted platform / auth** — the web app's sign-up is a **demo** (hashed
   passwords, local JSON user store, clearly labeled). No real accounts.
 - **Cloudflare deploy** — code complete, not run live here.
-- **Python LLM wrapper** — JS wrapper is implemented and tested; the Python
-  equivalent is a designed next step (same 2-line shape).
+- **Python LLM wrapper** — implemented and tested in `packages/python`
+  (`muse_memory.with_memory`, same 2-line shape as the JS wrapper).
 - **Coding-agents use case (designed)** — a per-repo memory built from git
   history and past sessions, injected when the agent starts, with curated
   pages for architecture / conventions / in-flight work. Not implemented in
