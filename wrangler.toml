@@ -1,0 +1,12 @@
+# muse-memory on Cloudflare Workers (deploy target — NOT verified live here:
+# no Cloudflare credentials on this VM. Follow README "Deploy" to run it.)
+name = "muse-memory"
+main = "apps/web/worker.ts"
+compatibility_date = "2026-11-01"
+
+[[kv_namespaces]]
+binding = "MUSE_MEMORY_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+[vars]
+MUSE_MEMORY_STORE = "kv"
